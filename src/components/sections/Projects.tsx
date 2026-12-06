@@ -1,9 +1,11 @@
 const projects = [
 
   {
-    title: "Hemsida (Den här sidan)",
+    title: "Portfolio - hemsida",
     description: "Personlig hemsida för visning av projekt, utbildning, etc",
-    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS"],
+    status: "Färdigställd",
+    technologies: ["React", "TypeScript", "JavaScript", "Vite", "Tailwind CSS"],
+    github: "https://github.com/axelvikstrom/portfolio_axel"
 
   },
 
@@ -14,7 +16,8 @@ const projects = [
     technologies: ["React", "TypeScript", "Vite"],
     github: "https://github.com/axelvikstrom/pc-builder-sweden",
   },
-    {
+
+  {
     title: "Konsthall Tornedalen",
     description: "Projektarbete under kursen Interaktionsdesign & Programmering - D0027E",
     status: "Färdigställd",
@@ -22,6 +25,7 @@ const projects = [
     github: "https://github.com/Fabbediklabbe/Konsthall-Tornedalen"
 
   },
+
   {
     title: "Human-AI Collaboration: En studie om hur generativ AI kan stödja prototyputveckling inom systemutveckling",
     Status: "Publicerat",
@@ -34,7 +38,10 @@ const projects = [
 
 export const Projects = () => {
   return (
-    <section className="min-h-screen px-4 py-24 text-gray-100">
+    <section 
+
+    id ="projects" 
+    className="min-h-screen px-4 py-24 text-gray-100">
       <div className="mx-auto max-w-5xl">
         <h1 className="mb-8 bg-gradient-to-r from-green-300 to-yellow-300 bg-clip-text text-center text-4xl font-bold text-transparent md:text-6xl">
           Mina projekt

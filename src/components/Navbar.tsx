@@ -40,7 +40,7 @@ export const Navbar = ({menuOpen, setMenuOpen}) => {
         <a 
             href="#contact" 
             className="text-gray-300 transition-colors hover:text-white">
-            Kontakt
+            Kontakt & Länkar
         </a>
           </div>
         </div>

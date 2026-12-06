@@ -43,7 +43,7 @@ const courses = [
   "Applied Computer Security - A7010E",
 ];
 
-const leetcodeSolved = 6; // Ändra siffran när du löser fler problem
+const leetcodeSolved = 6; // Ändra siffran när jag löst mer problem
 
 export const About = () => {
   return (
