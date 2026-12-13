@@ -1,6 +1,11 @@
-import { useEffect } from "react";
+import type { Dispatch, SetStateAction } from "react";
 
-export const MobileMenu = ({menuOpen, setMenuOpen}) => {
+type MobileMenuProps = {
+  menuOpen: boolean;
+  setMenuOpen: Dispatch<SetStateAction<boolean>>;
+};
+
+export const MobileMenu = ({menuOpen, setMenuOpen}: MobileMenuProps) => {
 
   return (
     <div className={`fixed top-0 left-0 flex w-full bg-[rgba(10,10,10,0.8)] z-40 flex-col items-center justify-center

@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react";
 
-export const LoadingScreen = ({ onComplete }) => {
+type LoadingScreenProps = {
+  onComplete: () => void;
+};
+
+export const LoadingScreen = ({ onComplete }: LoadingScreenProps) => {
     const [text, setText] = useState("");
     const fullText = "laddar hemsida";
 

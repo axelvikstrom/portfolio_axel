@@ -1,6 +1,12 @@
 import { useEffect } from "react";
+import type { Dispatch, SetStateAction } from "react";
 
-export const Navbar = ({menuOpen, setMenuOpen}) => {
+type NavbarProps = {
+  menuOpen: boolean;
+  setMenuOpen: Dispatch<SetStateAction<boolean>>;
+};
+
+export const Navbar = ({menuOpen, setMenuOpen}: NavbarProps) => {
 
     useEffect(() => {
         document.body.style.overflow = menuOpen ? "hidden" : "";
